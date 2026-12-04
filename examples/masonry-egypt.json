@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "4b315074-c669-43c2-95e0-f41c0cad8826",
+  "meta": {
+    "name": "مثال اختبار — طوب أحمر مصري",
+    "owner": "",
+    "contractor": "",
+    "engineer": "",
+    "location": "",
+    "date": "2026-12-04",
+    "number": "",
+    "revision": "",
+    "notes": "سعر المصنعية 2000 جنيه/ألف طوبة قيمة اختبار فقط وليست سعر سوق.",
+    "company": "",
+    "country": "EG",
+    "currency": "EGP",
+    "terms": ""
+  },
+  "mode": "advanced",
+  "rounding": "project",
+  "items": [
+    {
+      "id": "76b76e58-84f4-494e-9921-5d02960985c9",
+      "name": "W1 — طوب أحمر",
+      "classification": "المباني الخارجية",
+      "building": "",
+      "floor": "",
+      "zone": "",
+      "unit": "area",
+      "cavity": 0,
+      "wall": {
+        "shape": "rectangle",
+        "basis": "net",
+        "count": 1,
+        "length": 10,
+        "height": 3,
+        "height2": 3,
+        "area": 30,
+        "thickness": 12,
+        "slab": 0,
+        "beam": 0,
+        "openingPolicy": "all",
+        "threshold": 0,
+        "deductions": []
+      },
+      "layers": [
+        {
+          "thickness": 12,
+          "brick": {
+            "id": "preset-0",
+            "name": "الطوب الأحمر المصمت",
+            "length": 25,
+            "width": 12,
+            "height": 6,
+            "dimensionBasis": "actual",
+            "nominalLength": 40,
+            "nominalHeight": 20
+          },
+          "orientation": "stretcher",
+          "jointH": 1,
+          "jointV": 1,
+          "countMethod": "geometry",
+          "brickRate": 12.5,
+          "brickWaste": 5,
+          "mortarMethod": "geometry",
+          "mortarRate": 0.015,
+          "mortarWaste": 0,
+          "cementWaste": 0,
+          "sandWaste": 0,
+          "productWaste": 0,
+          "mix": {
+            "cement": 1,
+            "sand": 4,
+            "dry": 1.33,
+            "density": 1440,
+            "bag": 50
+          },
+          "productName": "مونة جاهزة / لاصق حسب المصنع",
+          "productBasis": "area",
+          "productBag": 25,
+          "brickPriceUnit": "each",
+          "brickVolumeBasis": "external",
+          "pallet": 100,
+          "cementPriceUnit": "bag",
+          "sandPriceUnit": "volume",
+          "sandDensity": 1.6,
+          "productPriceUnit": "bag",
+          "prices": {
+            "brick": 0,
+            "cement": 0,
+            "sand": 0,
+            "product": 0
+          }
+        }
+      ],
+      "labor": {
+        "method": "thousand",
+        "rate": 2000,
+        "brickBasis": "installed",
+        "workers": 1,
+        "days": 1
+      },
+      "extras": []
+    }
+  ],
+  "extras": [],
+  "pricing": {
+    "overhead": 0,
+    "overheadBase": "direct",
+    "risk": 0,
+    "riskBase": "afterOverhead",
+    "profit": 0,
+    "profitMethod": "markup",
+    "profitBase": "cost",
+    "tax": 0,
+    "taxBase": "beforeTax"
+  }
+}

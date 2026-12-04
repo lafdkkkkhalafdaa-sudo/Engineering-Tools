@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "id": "db8efb9e-6fe7-479d-a86e-eb10e6782ca3",
+  "meta": {
+    "name": "مثال اختبار — بلوك أسمنتي",
+    "owner": "",
+    "contractor": "",
+    "engineer": "",
+    "location": "",
+    "date": "2026-12-04",
+    "number": "",
+    "revision": "",
+    "notes": "بيانات اختبار هندسية وليست أسعار سوق أو مواصفات تنفيذ معتمدة.",
+    "company": "شركة تطوير البناء الحديث للمقاولات",
+    "country": "SA",
+    "currency": "SAR",
+    "terms": ""
+  },
+  "mode": "quick",
+  "rounding": "project",
+  "items": [
+    {
+      "id": "ae501b79-dfff-4f12-b772-60db23cf5cc6",
+      "name": "W1 — جدار بلوك أسمنتي",
+      "classification": "المباني الخارجية",
+      "building": "",
+      "floor": "",
+      "zone": "",
+      "unit": "area",
+      "cavity": 0,
+      "wall": {
+        "shape": "rectangle",
+        "basis": "gross",
+        "count": 1,
+        "length": 10,
+        "height": 3,
+        "height2": 3,
+        "area": 30,
+        "thickness": 20,
+        "slab": 0.2,
+        "beam": 0.3,
+        "openingPolicy": "all",
+        "threshold": 0,
+        "deductions": [
+          {
+            "id": "a3ff149b-3b52-4521-9c7e-9f7407223f81",
+            "name": "فتحة 4 م²",
+            "kind": "door",
+            "width": 2,
+            "height": 2,
+            "count": 1,
+            "enabled": true
+          }
+        ]
+      },
+      "layers": [
+        {
+          "thickness": 20,
+          "brick": {
+            "id": "preset-3",
+            "name": "البلوك الأسمنتي المفرغ",
+            "length": 39,
+            "width": 20,
+            "height": 19,
+            "dimensionBasis": "actual",
+            "nominalLength": 40,
+            "nominalHeight": 20
+          },
+          "orientation": "stretcher",
+          "jointH": 1,
+          "jointV": 1,
+          "countMethod": "geometry",
+          "brickRate": 12.5,
+          "brickWaste": 5,
+          "mortarMethod": "geometry",
+          "mortarRate": 0.015,
+          "mortarWaste": 0,
+          "cementWaste": 0,
+          "sandWaste": 0,
+          "productWaste": 0,
+          "mix": {
+            "cement": 1,
+            "sand": 4,
+            "dry": 1.33,
+            "density": 1440,
+            "bag": 50
+          },
+          "productName": "مونة جاهزة / لاصق حسب المصنع",
+          "productBasis": "area",
+          "productBag": 25,
+          "brickPriceUnit": "each",
+          "brickVolumeBasis": "external",
+          "pallet": 100,
+          "cementPriceUnit": "bag",
+          "sandPriceUnit": "volume",
+          "sandDensity": 1.6,
+          "productPriceUnit": "bag",
+          "prices": {
+            "brick": 0,
+            "cement": 0,
+            "sand": 0,
+            "product": 0
+          }
+        }
+      ],
+      "labor": {
+        "method": "area",
+        "rate": 0,
+        "brickBasis": "installed",
+        "workers": 1,
+        "days": 1
+      },
+      "extras": []
+    }
+  ],
+  "extras": [],
+  "pricing": {
+    "overhead": 0,
+    "overheadBase": "direct",
+    "risk": 0,
+    "riskBase": "afterOverhead",
+    "profit": 0,
+    "profitMethod": "markup",
+    "profitBase": "cost",
+    "tax": 0,
+    "taxBase": "beforeTax"
+  }
+}

@@ -26,9 +26,9 @@ test('Arabic interface, automatic calculations and invalid input recovery', asyn
     assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
     assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
     assert.equal(await page.title(), 'أدوات المهندس');
-    assert.equal(await page.locator('.tool-card').count(), 5);
+    assert.equal(await page.locator('.tool-card').count(), 6);
     assert.equal(await page.locator('.soon').count(), 3);
-    assert.equal(await page.locator('.tool-card a, a.tool-card').count(), 2);
+    assert.equal(await page.locator('.tool-card a, a.tool-card').count(), 3);
     for (const width of [390, 1280]) {
       await page.setViewportSize({ width, height: 900 });
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
